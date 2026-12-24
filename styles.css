@@ -1,0 +1,9 @@
+body{
+
+background-color: aquamarine;
+}
+.image{
+    right: 2px;
+    width: 3px;
+    border-radius: 2%;
+}

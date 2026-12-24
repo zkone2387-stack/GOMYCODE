@@ -4,8 +4,70 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PORTFOLIO</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="acceuil">Acceuil</a></li>
+                <li><a href="#a propos"> A propos</a></li>
+                <li><a href=" travail">travail</a></li>
+                <li><a href="reprise">Reprise</a></li>
+                <li><a href="contact">Contact</a></li>
+            </ul>
+        </nav>
+        
+    </header>
+    <section id=" a-propos">
+        <h2>A propos de moi</h2>
+        <p>//</p>
+        <div class="image">
+            <img src="images/FB_IMG_1736327220548.jpg" alt="ma photo de profile">
+        </div>
+    </section>
+    <section id="travail">
+        <h2>Mes projets</h2>
+        <table border="">
+            <tr>
+                <th>projets</th>
+                <th>Description</th>
+                <th>Lien</th>
+            </tr>
+            <tr>
+                <td>Site personnel</td>
+                <td>creation de mon portfolio en html et css</td>
+                <td><a href="#">visiter le site</a></td>
+            </tr>
+            <tr>
+                <td>Gestion de stock</td>
+                <td>ce site de gerer le stock des produit</td>
+                <td><a href="">voir ici</a></td>
+            </tr>
+            <tr>
+                <td>calculatrice</td>
+                <td>une calculatrice scientifique</td>
+                <td><a href="#">lien du projet</a></td>
+            </tr>
+        </table>
+    </section>
+    <section id="cv">
+        <h2>mon CV</h2>
+        <a href="resume.pdf" download="">télecharger mon cv</a>
+        <video width="220" controls>
+            <source src="video/presentation.mp4" type="video/mp4">
+        </video>
+    </section>
+    <section id="contact">
+        <form action="">
+            <input type="text" name="NOM" placeholder="nom">
+            <input type="text" name="PRENOM" placeholder="prenom">
+            <input type="email" name="mail" placeholder="mail">
+            <textarea name="message" id="" cols="30" rows="10"></textarea>
+            <input type="submit" value="envoyer">
+        </form>
+    </section>
+    <footer> &copy;2026zkcode</footer>
 
 </body>
 </html>
